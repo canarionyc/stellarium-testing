@@ -1,0 +1,13 @@
+{
+  "python.defaultInterpreterPath": "C:\\Python312\\python.exe",
+  "pyrefly.pythonPath": "C:\\Python312\\python.exe",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/src"
+  ],
+  "python.autoComplete.extraPaths": [
+    "${workspaceFolder}/src"
+  ],
+  "python.globalModuleInstallation": true,
+  "debugpy.showPythonInlineValues": true,
+  "python-envs.pythonProjects": []
+}
