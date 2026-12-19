@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "H:/My Drive/Mithras"
+		}
+	],
+	"settings": {
+		"terminal.integrated.env.windows": {
+			"PYTHONPATH": "${workspaceFolder}/src"
+		},
+		"jupyter.notebookFileRoot": "${workspaceFolder}",
+		"files.associations": {
+			"*.ssc": "javascript"
+		}
+	}
+}

@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Mithras Study — Module 1: Origins &amp; Theogony</name>
+    <description>Geographic companion to Module 1 (Origins, Divine Genealogy / Theogony, and Cosmic Birth) based on Franz Cumont's 'The Mysteries of Mithra' and M. J. Vermaseren's 'Mithras, the Secret God'.</description>
+    <Style id="style_origins">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style_theogony">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style_birth">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/ltblu-diamond.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style_route">
+      <LineStyle>
+        <color>cc00aaff</color>
+        <width>3</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>1. Eastern Origins &amp; Syncretism</name>
+      <Placemark>
+        <name>Hara Berezaiti (Alborz Range / Mt. Damavand, Iran)</name>
+        <styleUrl>#style_origins</styleUrl>
+        <description>&lt;h3&gt;Hara Berezaiti — Mythic Mountain of Dawn&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; In &lt;i&gt;Yasht X&lt;/i&gt; (the Avestan Hymn to Mithra), Mithra rises in golden light atop Hara Berezaiti—later localized in the Alborz mountains—scanning the Aryan lands with ten thousand eyes before the sun appears.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Vermaseren, &lt;i&gt;Mithras, the Secret God&lt;/i&gt;, Ch. 1 &amp;amp; Ch. 10 (p. 75); Cumont, &lt;i&gt;The Mysteries of Mithra&lt;/i&gt;, Ch. 1 (pp. 2–5).&lt;/p&gt;</description>
+        <Point>
+          <coordinates>52.1096,35.9519,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Boghazköy / Hattusa (Hittite-Mitanni Treaty, Turkey)</name>
+        <styleUrl>#style_origins</styleUrl>
+        <description>&lt;h3&gt;Boghazköy / Hattusa — Earliest Mention of Mitra (c. 1380 BCE)&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Clay cuneiform tablets (CTH 51 / KBo 1, 1) excavated in 1907 record a treaty between Hittite King Suppiluliuma I and Mitanni King Shattiwaza invoking &lt;i&gt;Mitra&lt;/i&gt; and &lt;i&gt;Varuna&lt;/i&gt; (Lord of Heaven) as oath-guardians—the oldest written testimony to the god's name.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Vermaseren, Ch. 1 (p. 13).&lt;/p&gt;</description>
+        <Point>
+          <coordinates>34.6153,40.0197,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Babylon (Crucible of Chaldean Astrolatry, Iraq)</name>
+        <styleUrl>#style_origins</styleUrl>
+        <description>&lt;h3&gt;Babylon — Iranian Mazdaism Meets Chaldean Star-Worship&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Following Persian rule in Mesopotamia, Chaldean priestly astronomy merged with Iranian theology: Ahura-Mazda was linked to Bel (Heaven), Anahita to Ishtar (Venus), and Mithra to Shamash (the Sun, god of justice and mountain dawn).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Cumont, Ch. 1 (p. 10); Vermaseren, Ch. 2 &amp;amp; Ch. 15 (pp. 20, 153–155).&lt;/p&gt;</description>
+        <Point>
+          <coordinates>44.4208,32.5364,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dascylium / Ergili (Achaemenid Magi Relief, Turkey)</name>
+        <styleUrl>#style_origins</styleUrl>
+        <description>&lt;h3&gt;Dascylium — 5th-Century BCE Relief of the Magi&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Satrapal capital of Hellespontine Phrygia where an Achaemenid marble relief (now in the Istanbul Archaeology Museums) depicts two Magi holding bundles of tamarisk (&lt;i&gt;barsom&lt;/i&gt;)—illustrating the Anatolian Magi who transformed Mithra into the focal deity of a mystery cult.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Vermaseren, Ch. 2, Fig. 1 (pp. 20–21).&lt;/p&gt;</description>
+        <Point>
+          <coordinates>28.0706,40.1325,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Nemrud Dagh (Hierothesion of Antiochus I, Turkey)</name>
+        <styleUrl>#style_origins</styleUrl>
+        <description>&lt;h3&gt;Nemrud Dagh — Greco-Persian Syncretic Pantheon (c. 69–34 BCE)&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Mountaintop tomb-sanctuary of King Antiochus I of Commagene featuring colossal statues and handshake (&lt;i&gt;dexiosis&lt;/i&gt;) reliefs fusing Greek and Iranian genealogies: &lt;i&gt;Zeus-Oromasdes&lt;/i&gt; (Ahura-Mazda) and &lt;i&gt;Apollo-Mithras-Helios-Hermes&lt;/i&gt;, alongside the 62 BCE Lion Horoscope.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Cumont, Ch. 1, Figs. 1 &amp;amp; 8 (pp. 14, 27).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Catalog Reference:&lt;/b&gt; &lt;a href=&quot;https://mithras-codex.org/object/MC-76&quot;&gt;Mithras Codex — Commagene Sister Relief (Arsameia)&lt;/a&gt;&lt;/p&gt;</description>
+        <Point>
+          <coordinates>38.7408,37.9806,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dura-Europos Mithraeum (Syria)</name>
+        <styleUrl>#style_origins</styleUrl>
+        <description>&lt;h3&gt;Dura-Europos — Enthroned Magi, Saturn &amp;amp; Gigantomachy&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Frontier garrison sanctuary excavated by Yale, preserving frescoes of two enthroned Magi, Saturn reclining with a &lt;i&gt;harpē&lt;/i&gt;, Jupiter/Ahura-Mazda battling serpent-legged Giants, and Mithras emerging from a flame-wreathed rock.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Vermaseren, Plates 1, 6, 7; Figs. 40, 44 (pp. 22, 76, 107, 110).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Museum Catalog:&lt;/b&gt; &lt;a href=&quot;https://duraeuropos.artgallery.yale.edu/Mithraeum&quot;&gt;Yale University Art Gallery — Dura-Europos Mithraeum&lt;/a&gt;&lt;/p&gt;</description>
+        <Point>
+          <coordinates>40.7289,34.7475,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>2. Theogony &amp; Infinite Time (Zervan / Kronos-Aion)</name>
+      <Placemark>
+        <name>Ostia Antica — Mithraeum of C. Valerius Heracles (Italy)</name>
+        <styleUrl>#style_theogony</styleUrl>
+        <description>&lt;h3&gt;Ostia Antica — Lion-Headed Kronos / Zervan Akarana (190 CE)&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Findspot of the famous marble statue of the lion-headed God of Infinite Time (CIMRM 312–313, now in the Vatican Museums), dedicated by &lt;i&gt;Pater&lt;/i&gt; C. Valerius Heracles and his sons. Four wings bear the seasons, a six-coiled serpent traces the ecliptic, and keys/thunderbolts symbolize sovereignty over the cosmos.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Cumont, Ch. 4, Fig. 20 (pp. 105–109); Vermaseren, Ch. 12 (p. 117).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Catalog Reference:&lt;/b&gt; &lt;a href=&quot;https://mithras.tertullian.org/display.php?page=cimrm312&quot;&gt;CIMRM 312–313 Catalogue Entry (Vatican Holding)&lt;/a&gt;&lt;/p&gt;</description>
+        <Point>
+          <coordinates>12.2917,41.7558,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Modena — Galleria Estense (Phanes / Aion Relief, Italy)</name>
+        <styleUrl>#style_theogony</styleUrl>
+        <description>&lt;h3&gt;Modena — Orphic-Mithraic Birth of Time-God Phanes/Aion (CIMRM 695)&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Marble relief (inv. 2676) showing a winged, serpent-entwined youth emerging from a flaming cosmic egg inside the 12 zodiac signs, flanked by the four Winds. Originally Orphic, it was repurposed for Mithras by &lt;i&gt;Pater&lt;/i&gt; Felix—who erased his wife Euphrosyne's name from the inscription.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Cumont, Fig. 49 (p. 222); Vermaseren, Plate 9 &amp;amp; Ch. 12 (pp. 122–123, 160).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Museum Catalog:&lt;/b&gt; &lt;a href=&quot;https://gallerie-estensi.beniculturali.it/blog/il-rilievo-marmoreo-con-il-dio-aion-phanes/&quot;&gt;Galleria Estense Official Entry&lt;/a&gt; | &lt;a href=&quot;https://mithras-codex.org/object/MC-1386&quot;&gt;Mithras Codex (MC-1386)&lt;/a&gt;&lt;/p&gt;</description>
+        <Point>
+          <coordinates>10.9211,44.6481,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Virunum / Zollfeld (Noricum, Austria)</name>
+        <styleUrl>#style_theogony</styleUrl>
+        <description>&lt;h3&gt;Virunum — Gigantomachy &amp;amp; Horned Saturn-Oceanus&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; White Italian marble fragments (now in Landesmuseum Kärnten, Klagenfurt) showing Ahura-Mazda/Jupiter fighting the Giants on the upper border and Mithras's rock-birth below, alongside a horned Saturn-Neptune figure highlighting the divine triad of Time, Heaven, and Ocean.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Cumont, Fig. 24 (p. 113); Vermaseren, Ch. 10 (p. 77).&lt;/p&gt;</description>
+        <Point>
+          <coordinates>14.3667,46.6975,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>3. Cosmic Birth (Petra Genetrix &amp; Cosmic Egg)</name>
+      <Placemark>
+        <name>San Clemente Mithraeum (Rome, Italy)</name>
+        <styleUrl>#style_birth</styleUrl>
+        <description>&lt;h3&gt;San Clemente, Rome — Mithras Born from the Rock (CIMRM 344)&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Underground Roman mithraeum preserving a marble statuette of the naked, Phrygian-capped Mithras rising from the &lt;i&gt;petra genetrix&lt;/i&gt; (Generative Rock)—carved here like a pine cone—illustrating Western Mithraism's rejection of biological parentage.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Cumont, Ch. 4, Fig. 30 (p. 130); Vermaseren, Ch. 10 (p. 75).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Catalog Reference:&lt;/b&gt; &lt;a href=&quot;https://mithras-codex.org/object/MC-1660&quot;&gt;Mithras Codex (MC-1660 / CIMRM 344)&lt;/a&gt;&lt;/p&gt;</description>
+        <Point>
+          <coordinates>12.4975,41.8894,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Poetovio / Ptuj Mithraeum III (Slovenia)</name>
+        <styleUrl>#style_birth</styleUrl>
+        <description>&lt;h3&gt;Poetovio (Ptuj) — Rock-Birth Beneath Reclining Saturn&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Danubian customs-station sanctuary with reliefs showing Mithras emerging from a serpent-coiled rock (CIMRM 1492) and Cautes &amp;amp; Cautopates lifting Mithras out of the rock while Saturn reclines above, crowned by Victory with the sacrificial dagger ready (CIMRM 1593).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Vermaseren, Ch. 10, Fig. 17 (pp. 76–77).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Catalog Reference:&lt;/b&gt; &lt;a href=&quot;https://mithras.tertullian.org/display.php?page=cimrm1492&quot;&gt;CIMRM 1492–1493 (Ptuj Regional Museum)&lt;/a&gt;&lt;/p&gt;</description>
+        <Point>
+          <coordinates>15.8606,46.4228,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Trier — Altbachtal Mithraeum (Germany)</name>
+        <styleUrl>#style_birth</styleUrl>
+        <description>&lt;h3&gt;Trier (Augusta Treverorum) — Rock-Birth &amp;amp; Turning the Zodiac (CIMRM 985)&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; Stone relief (now in Rheinisches Landesmuseum Trier) depicting rock-born Mithras as &lt;i&gt;Kosmokrator&lt;/i&gt;—holding the celestial globe in his left hand while turning the zodiac ring with his right, framed by the four Winds.&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Vermaseren, Ch. 10, 11 &amp;amp; 15 (pp. 75–76, 115, 123, 159).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Catalog Reference:&lt;/b&gt; &lt;a href=&quot;https://mithras.tertullian.org/display.php?page=cimrm985&quot;&gt;CIMRM 985 Catalogue Entry (Rheinisches Landesmuseum Trier)&lt;/a&gt;&lt;/p&gt;</description>
+        <Point>
+          <coordinates>6.6431,49.7517,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Housesteads / Vercovicium Mithraeum (Hadrian's Wall, UK)</name>
+        <styleUrl>#style_birth</styleUrl>
+        <description>&lt;h3&gt;Housesteads (Borcovicium) — Mithras Saecularis Born from the Egg (CIMRM 860)&lt;/h3&gt;
+                    &lt;p&gt;&lt;b&gt;Role in Module 1:&lt;/b&gt; 3rd-century CE frontier relief (now in Great North Museum: Hancock, Newcastle) fusing Mithras with Orphic Phanes and Aion: the young god rises from a split cosmic egg inside an oval zodiac ring, bearing the title &lt;i&gt;Saecularis&lt;/i&gt; (Lord of the Age / Eternal Time).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Texts:&lt;/b&gt; Vermaseren, Ch. 12 (pp. 123–124).&lt;/p&gt;
+                    &lt;p&gt;&lt;b&gt;Museum &amp;amp; Catalog Links:&lt;/b&gt; &lt;a href=&quot;https://www.english-heritage.org.uk/visit/places/housesteads-roman-fort-hadrians-wall/history/mithras-and-eastern-religion/&quot;&gt;English Heritage / Great North Museum Feature&lt;/a&gt; | &lt;a href=&quot;https://mithras-codex.org/object/MC-935&quot;&gt;Mithras Codex (MC-935)&lt;/a&gt;&lt;/p&gt;</description>
+        <Point>
+          <coordinates>-2.3311,55.0128,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>4. Theological Transmission Corridor (Schematic)</name>
+      <Placemark>
+        <name>Iran -&gt; Babylon -&gt; Anatolia -&gt; Rome -&gt; Danube/Rhine -&gt; Britain</name>
+        <styleUrl>#style_route</styleUrl>
+        <description>Schematic cultural arc tracing the theological evolution of Mithras from Indo-Iranian light deity through Chaldean astrology and Anatolian Magi to the Roman mystery cult on the northern frontiers.</description>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>52.1096,35.9519,0 44.4208,32.5364,0 40.7289,34.7475,0 38.7408,37.9806,0 34.6153,40.0197,0 28.0706,40.1325,0 12.2917,41.7558,0 12.4975,41.8894,0 10.9211,44.6481,0 15.8606,46.4228,0 14.3667,46.6975,0 6.6431,49.7517,0 -2.3311,55.0128,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

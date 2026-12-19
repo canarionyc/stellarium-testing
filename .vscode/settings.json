@@ -9,5 +9,8 @@
   ],
   "python.globalModuleInstallation": true,
   "debugpy.showPythonInlineValues": true,
-  "python-envs.pythonProjects": []
+  "python-envs.pythonProjects": [],
+  "files.associations": {
+    "*.ssc": "javascript"
+  }
 }

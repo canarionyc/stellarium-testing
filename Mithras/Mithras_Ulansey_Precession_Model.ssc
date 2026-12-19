@@ -1,0 +1,111 @@
+//
+// Name: Mithras Study — David Ulansey's Precession Model
+// License: Public Domain
+// Author: Mithras Private Study Companion
+// Version: 1.0
+// Description: 4-scene Stellarium demonstration of David Ulansey's precession hypothesis
+//   ("The Origins of the Mithraic Mysteries", 1989):
+//   (1) Age of Taurus (~2500 BCE): Vernal Equinox in Taurus with Perseus directly overhead,
+//   (2) Age of Taurus (~2500 BCE): The entire Tauroctony animal band aligned along the Celestial Equator,
+//   (3) Age of Taurus (~2500 BCE): Summer Solstice in Leo & Winter Solstice in Aquarius,
+//   (4) Hipparchus's Era (128 BCE): Precession shifts the Vernal Equinox from Taurus into Aries.
+//
+// How to run:
+//   1. Open Stellarium Desktop -> press F12 (Script Console).
+//   2. Load this file and click Run (Play).
+//
+
+var AUTO_ADVANCE = true;   // Set to false to pause indefinitely at each scene (resume in F12)
+var SCENE_WAIT_SEC = 20;   // Seconds per scene when AUTO_ADVANCE = true
+
+function showBanner(title, subtitle) {
+    LabelMgr.deleteAllLabels();
+    LabelMgr.labelScreen(title, 30, 30, true, 22, "#ffd27d");
+    LabelMgr.labelScreen(subtitle, 30, 62, true, 15, "#e6eef8");
+}
+
+function holdScene(seconds) {
+    if (AUTO_ADVANCE) {
+        core.wait(seconds);
+    } else {
+        core.pauseScript();
+    }
+}
+
+// --- SETUP ---
+core.clear("natural");
+core.setTimeRate(0);
+core.setDiskViewport(false);
+core.setProjectionMode("ProjectionStereographic");
+try { core.setSkyCulture("western"); } catch (e) {}
+
+ConstellationMgr.setFlagLines(true);
+ConstellationMgr.setFlagLabels(true);
+ConstellationMgr.setFlagArt(true);
+ConstellationMgr.setArtIntensity(0.35);
+
+// Critical for precession: use "of date" lines, NOT J2000
+GridLinesMgr.setFlagEquatorLine(true);
+GridLinesMgr.setFlagEclipticLine(true);
+GridLinesMgr.setFlagEquinoxPoints(true);
+GridLinesMgr.setFlagSolsticePoints(true);
+GridLinesMgr.setFlagEquatorJ2000Line(false);
+GridLinesMgr.setFlagEclipticJ2000Line(false);
+
+LandscapeMgr.setFlagLandscape(false);
+LandscapeMgr.setFlagAtmosphere(false);
+LandscapeMgr.setFlagCardinalPoints(false);
+StelMovementMgr.setEquatorialMount(true);
+
+// ============================================================================
+// SCENE 1: AGE OF TAURUS (~2500 BCE) — PERSEUS DIRECTLY ABOVE TAURUS
+// ============================================================================
+core.setObserverLocation(34.8956, 36.9167, 20, 0, "Tarsus (Cilicia)", "Earth");
+core.setJDay(808399.5000); // 2500 BCE (Astro Year -2499), Apr 12 00:00 UTC
+
+core.moveToRaDec("00h00m00s", "+15d00m00s", 2.0);
+StelMovementMgr.zoomTo(82, 2.0);
+showBanner(
+    "Ulansey Scene 1: Age of Taurus (~2500 BCE) — Perseus Over the Bull",
+    "Vernal Equinox sits in Taurus. Directly north stands Perseus (hero of Tarsus, wearing a Phrygian cap)."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 2: AGE OF TAURUS (~2500 BCE) — EQUATORIAL TAUROCTONY CONSTELLATIONS
+// ============================================================================
+core.moveToRaDec("06h15m00s", "-04d00m00s", 3.0);
+StelMovementMgr.zoomTo(158, 3.0);
+showBanner(
+    "Ulansey Scene 2: Age of Taurus (~2500 BCE) — The Celestial Equator Star Map",
+    "Follow the Equator (of date): Taurus (W equinox) -> Canis Minor -> Hydra -> Crater -> Corvus -> Spica -> Scorpius (E equinox)."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 3: AGE OF TAURUS (~2500 BCE) — SUMMER SOLSTICE IN LEO
+// ============================================================================
+core.moveToRaDec("06h00m00s", "+22d00m00s", 2.5);
+StelMovementMgr.zoomTo(78, 2.5);
+showBanner(
+    "Ulansey Scene 3: Age of Taurus (~2500 BCE) — Summer Solstice in Leo",
+    "During the Age of Taurus, the Summer Solstice stood in Leo (fire) above Hydra/Crater (water)."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 4: HIPPARCHUS'S ERA (128 BCE) — PRECESSION SHIFTS EQUINOX INTO ARIES
+// ============================================================================
+core.setJDay(1674754.0000); // 128 BCE (Astro Year -127), Mar 24 12:00 UTC
+core.moveToRaDec("00h00m00s", "+10d00m00s", 2.5);
+StelMovementMgr.zoomTo(85, 2.5);
+showBanner(
+    "Ulansey Scene 4: 128 BCE (Hipparchus) — The Bull Is 'Slain' by Precession",
+    "Equinox has shifted ~33 deg backward from Taurus into Aries. Ulansey: Mithras = hyper-cosmic power moving the whole sphere."
+);
+holdScene(SCENE_WAIT_SEC);
+
+showBanner(
+    "Ulansey Tour Complete — Test the Contrast Yourself",
+    "Press F5 and toggle between year -2499 and year 150 to watch the Equator slide off the Tauroctony animals."
+);

@@ -1,0 +1,123 @@
+//
+// Name: Mithras Study — Roger Beck's Celestial-Harmony & Star-Talk Model
+// License: Public Domain
+// Author: Mithras Private Study Companion
+// Version: 1.0
+// Description: 4-scene Stellarium demonstration of Roger Beck's "star-talk" / celestial-harmony
+//   model (and Stanley Insler's seasonal sky model), grounded in Porphyry's De Antro Nympharum:
+//   (1) Roman Era (150 CE): Porphyry's "proper seat" at the Equinoxes flanked by Solstice Gates (Cancer/Capricorn),
+//   (2) Rome, May 2, 150 CE (Post-Sunset): Living Roman sky — Taurus setting heliacally as Scorpius rises (Insler/Beck),
+//   (3) Rome, Aug 4, 150 CE: Astrological Houses/Exaltations — Sun in Leo (domicile) & Moon in Taurus (exaltation),
+//   (4) Rome, Nov 5, 150 CE: Autumnal Opposition — Sun in Scorpius (Cautopates's pole, 180 deg opposite Taurus).
+//
+// How to run:
+//   1. Open Stellarium Desktop -> press F12 (Script Console).
+//   2. Load this file and click Run (Play).
+//
+
+var AUTO_ADVANCE = true;   // Set to false to pause indefinitely at each scene (resume in F12)
+var SCENE_WAIT_SEC = 20;   // Seconds per scene when AUTO_ADVANCE = true
+
+function showBanner(title, subtitle) {
+    LabelMgr.deleteAllLabels();
+    LabelMgr.labelScreen(title, 30, 30, true, 22, "#9be2ff");
+    LabelMgr.labelScreen(subtitle, 30, 62, true, 15, "#e6eef8");
+}
+
+function holdScene(seconds) {
+    if (AUTO_ADVANCE) {
+        core.wait(seconds);
+    } else {
+        core.pauseScript();
+    }
+}
+
+// --- SETUP ---
+core.clear("natural");
+core.setTimeRate(0);
+core.setDiskViewport(false);
+core.setProjectionMode("ProjectionStereographic");
+try { core.setSkyCulture("western"); } catch (e) {}
+
+ConstellationMgr.setFlagLines(true);
+ConstellationMgr.setFlagLabels(true);
+ConstellationMgr.setFlagArt(true);
+ConstellationMgr.setArtIntensity(0.35);
+SolarSystem.setFlagLabels(true);
+
+GridLinesMgr.setFlagEquatorLine(true);
+GridLinesMgr.setFlagEclipticLine(true);
+GridLinesMgr.setFlagEquinoxPoints(true);
+GridLinesMgr.setFlagSolsticePoints(true);
+GridLinesMgr.setFlagEquatorJ2000Line(false);
+GridLinesMgr.setFlagEclipticJ2000Line(false);
+
+core.setObserverLocation(12.4922, 41.8902, 20, 0, "Rome (Ostia/Santa Prisca)", "Earth");
+
+// ============================================================================
+// SCENE 1: PORPHYRY'S CAVE GEOMETRY (DE ANTRO 24) — EQUINOXES & SOLSTICE GATES
+// ============================================================================
+core.setJDay(1775926.0000); // 150 CE, Mar 22 12:00 UTC (Roman Vernal Equinox)
+LandscapeMgr.setFlagLandscape(false);
+LandscapeMgr.setFlagAtmosphere(false);
+LandscapeMgr.setFlagCardinalPoints(false);
+StelMovementMgr.setEquatorialMount(true);
+
+core.moveToRaDec("03h00m00s", "+12d00m00s", 2.0);
+StelMovementMgr.zoomTo(135, 2.0);
+showBanner(
+    "Beck Scene 1: Porphyry's Cave Geometry (150 CE) — Equinox Seat & Solstice Gates",
+    "Sun at Vernal Equinox (Aries). North = Cancer (soul descent); South = Capricorn (soul ascent) — mapped onto Mithraeum benches."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 2: LIVING ROMAN SPRING SKY (MAY 2, 150 CE) — HELIACAL SETTING OF TAURUS
+// ============================================================================
+core.setJDay(1775967.3021); // 150 CE, May 2 19:15 UTC (Post-sunset in Rome)
+LandscapeMgr.setFlagLandscape(true);
+LandscapeMgr.setFlagAtmosphere(true);
+LandscapeMgr.setFlagCardinalPoints(true);
+StelMovementMgr.setEquatorialMount(false);
+
+core.moveToAltAzi("22d00m00s", "180d00m00s", 3.0);
+StelMovementMgr.zoomTo(148, 3.0);
+showBanner(
+    "Beck/Insler Scene 2: Rome, May 2, 150 CE (Post-Sunset) — No Precession Needed",
+    "Facing South: Taurus sinks into western sunset (right), Hydra/Crater/Corvus/Leo arch across South, Scorpius rises East (left)."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 3: SOLAR DOMICILE (LEO) & LUNAR EXALTATION (TAURUS) — AUG 4, 150 CE
+// ============================================================================
+core.setJDay(1776061.0000); // 150 CE, Aug 4 12:00 UTC (Sun in Leo + Moon in Taurus!)
+LandscapeMgr.setFlagLandscape(false);
+LandscapeMgr.setFlagAtmosphere(false);
+LandscapeMgr.setFlagCardinalPoints(false);
+StelMovementMgr.setEquatorialMount(true);
+
+core.moveToRaDec("06h30m00s", "+18d00m00s", 2.5);
+StelMovementMgr.zoomTo(125, 2.5);
+showBanner(
+    "Beck Scene 3: Star-Talk of Houses & Exaltations (Aug 4, 150 CE)",
+    "Sun stands in Leo (solar domicile, fire/Cautes) while the Moon stands in Taurus (lunar exaltation, fertile bull/moisture)."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 4: HARMONY OF TENSION IN OPPOSITION — SUN IN SCORPIUS (NOV 5, 150 CE)
+// ============================================================================
+core.setJDay(1776154.0000); // 150 CE, Nov 5 12:00 UTC (Sun in Scorpius)
+core.moveToRaDec("15h00m00s", "-18d00m00s", 2.5);
+StelMovementMgr.zoomTo(100, 2.5);
+showBanner(
+    "Beck Scene 4: Harmony of Opposites (Nov 5, 150 CE) — Sun in Scorpius",
+    "180 deg opposite Taurus (Cautes, spring/ascent) lies Scorpius (Cautopates, autumn/descent toward winter solstice)."
+);
+holdScene(SCENE_WAIT_SEC);
+
+showBanner(
+    "Beck Star-Talk Tour Complete — Interactive Mode",
+    "Compare Scene 2 (living Roman sky) with Ulansey's 2500 BCE equatorial model to judge which fits the cult better."
+);

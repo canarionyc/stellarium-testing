@@ -1,0 +1,144 @@
+//
+// Name: Mithras Study — Module 1 Archaeoastronomy Tour
+// License: Public Domain
+// Author: Mithras Private Study Companion
+// Version: 1.0
+// Description: Interactive 4-scene Stellarium tour testing the core astronomical hypotheses
+//   of Mithraism: (1) Age of Taurus equatorial star map (~3000 BCE, Ulansey),
+//   (2) Precession shift into Aries in the Roman era (150 CE),
+//   (3) Seasonal heliacal setting of Taurus over Rome (May 150 CE, Insler/Beck), and
+//   (4) The Nemrud Dagh Lion Horoscope conjunction (July 7, 62 BCE).
+//
+// How to run:
+//   1. Open Stellarium Desktop -> press F12 (Script Console).
+//   2. Click "Load script from file" and select Mithras_Module1_Sky_Tour.ssc.
+//   3. Click the Run (Play) button.
+//
+
+// --- USER CONFIGURATION ---
+var AUTO_ADVANCE = true;   // Set to false to pause indefinitely at each scene (resume via F12)
+var SCENE_WAIT_SEC = 18;   // Hold time per scene (seconds) when AUTO_ADVANCE is true
+
+function showBanner(title, subtitle) {
+    LabelMgr.deleteAllLabels();
+    LabelMgr.labelScreen(title, 30, 30, true, 22, "#ffd27d");
+    LabelMgr.labelScreen(subtitle, 30, 62, true, 15, "#e6eef8");
+}
+
+function holdScene(seconds) {
+    if (AUTO_ADVANCE) {
+        core.wait(seconds);
+    } else {
+        core.pauseScript();
+    }
+}
+
+// --- INITIALIZE CLEAN ARCHAOEASTRONOMY VIEW ---
+core.clear("natural");
+core.setTimeRate(0); // Freeze simulation clock
+core.setDiskViewport(false);
+core.setProjectionMode("ProjectionStereographic");
+
+// Try to load classical Greco-Roman sky culture if available (gracefully falls back if renamed)
+try {
+    core.setSkyCulture("western");
+} catch (e) {}
+
+// Enable constellation visuals
+ConstellationMgr.setFlagLines(true);
+ConstellationMgr.setFlagLabels(true);
+ConstellationMgr.setFlagArt(true);
+ConstellationMgr.setArtIntensity(0.35);
+
+// Enable "of date" astronomical coordinate lines (these shift with precession!)
+GridLinesMgr.setFlagEquatorLine(true);
+GridLinesMgr.setFlagEclipticLine(true);
+GridLinesMgr.setFlagEquinoxPoints(true);
+GridLinesMgr.setFlagSolsticePoints(true);
+GridLinesMgr.setFlagEquatorJ2000Line(false);
+GridLinesMgr.setFlagEclipticJ2000Line(false);
+
+// ============================================================================
+// SCENE 1A: AGE OF TAURUS (~3000 BCE) — VERNAL EQUINOX & PERSEUS ABOVE TAURUS
+// ============================================================================
+core.setObserverLocation(34.8956, 36.9167, 20, 0, "Tarsus (Cilicia)", "Earth");
+core.setJDay(625778.5000); // 3000 BCE (Astronomical Year -2999), Apr 16 00:00 UTC
+LandscapeMgr.setFlagLandscape(false);
+LandscapeMgr.setFlagAtmosphere(false);
+LandscapeMgr.setFlagCardinalPoints(false);
+StelMovementMgr.setEquatorialMount(true);
+
+core.moveToRaDec("00h00m00s", "+10d00m00s", 2.0);
+StelMovementMgr.zoomTo(85, 2.0);
+showBanner(
+    "Scene 1A: Age of Taurus (~3000 BCE) — Vernal Equinox & Perseus",
+    "Ecliptic crosses Celestial Equator inside Taurus; Phrygian-capped Perseus stands directly above the Bull."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 1B: AGE OF TAURUS (~3000 BCE) — FULL EQUATORIAL ANIMAL BAND
+// ============================================================================
+core.moveToRaDec("06h30m00s", "-05d00m00s", 3.0);
+StelMovementMgr.zoomTo(155, 3.0);
+showBanner(
+    "Scene 1B: Age of Taurus (~3000 BCE) — The Tauroctony Star Map",
+    "Follow the Celestial Equator left-to-right (E to W): Scorpius, Spica, Corvus, Crater, Hydra, Canis Minor, Taurus."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 2: ROMAN ERA (150 CE) — PRECESSION SHIFT INTO ARIES
+// ============================================================================
+core.setObserverLocation(12.4922, 41.8902, 20, 0, "Rome", "Earth");
+core.setJDay(1775925.0000); // 150 CE, March 21 12:00 UTC (Roman Vernal Equinox)
+core.moveToRaDec("00h00m00s", "+05d00m00s", 2.5);
+StelMovementMgr.zoomTo(85, 2.5);
+showBanner(
+    "Scene 2: Roman Era (150 CE) — Precession Out of Taurus",
+    "By the height of Roman Mithraism, the Vernal Equinox has precessed out of Taurus and into Aries."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 3: ROMAN SPRING EVENING (MAY 2, 150 CE) — HELIACAL SETTING OF TAURUS
+// ============================================================================
+core.setJDay(1775967.3021); // 150 CE, May 2 19:15 UTC (~20:05 Rome solar time)
+LandscapeMgr.setFlagLandscape(true);
+LandscapeMgr.setFlagAtmosphere(true);
+LandscapeMgr.setFlagCardinalPoints(true);
+StelMovementMgr.setEquatorialMount(false);
+
+core.moveToAltAzi("22d00m00s", "180d00m00s", 3.0); // Facing due South
+StelMovementMgr.zoomTo(145, 3.0);
+showBanner(
+    "Scene 3: Rome, May 2, 150 CE (Post-Sunset) — Insler/Beck Seasonal Model",
+    "Facing South: Taurus sinks into western twilight (right), Hydra/Crater/Corvus/Leo span South, Scorpius rises East (left)."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// ============================================================================
+// SCENE 4: NEMRUD DAGH LION HOROSCOPE (JULY 7, 62 BCE)
+// ============================================================================
+core.setObserverLocation(38.7408, 37.9806, 2134, 0, "Nemrud Dagh (Commagene)", "Earth");
+core.setJDay(1698965.2292); // 62 BCE (Astronomical Year -61), July 7 17:30 UTC
+LandscapeMgr.setFlagLandscape(true);
+LandscapeMgr.setFlagAtmosphere(true);
+LandscapeMgr.setFlagCardinalPoints(true);
+SolarSystem.setFlagLabels(true);
+
+core.selectObjectByName("Regulus", false);
+StelMovementMgr.setFlagTracking(true);
+StelMovementMgr.zoomTo(32, 3.0);
+showBanner(
+    "Scene 4: Nemrud Dagh, July 7, 62 BCE — The Lion Horoscope of Antiochus I",
+    "Crescent Moon, Jupiter, Mercury, and Mars gathered in Leo beside Regulus (Commagene royal syncretism)."
+);
+holdScene(SCENE_WAIT_SEC);
+
+// Clean end state: leave Scene 4 interactive so user can explore freely
+StelMovementMgr.setFlagTracking(false);
+showBanner(
+    "Tour Complete — Interactive Mode",
+    "Use F5 (Date/Time) or drag the sky to explore freely. Clear this banner by closing/re-running or pressing Ctrl+Alt+D."
+);
